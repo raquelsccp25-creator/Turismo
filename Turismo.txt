@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo na Europa</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background: #2c3e50; color: white; padding: 2rem; text-align: center; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 15px; }
+        .card-content h3 { margin-top: 0; color: #e67e22; }
+        footer { text-align: center; padding: 20px; background: #2c3e50; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Explorando a Europa</h1>
+        <p>Descubra os destinos mais fascinantes do velho continente</p>
+    </header>
+
+    <main class="container">
+        <h2>Destinos em Destaque</h2>
+        
+        <section class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=500" alt="Torre Eiffel em Paris">
+                <div class="card-content">
+                    <h3>Paris, França</h3>
+                    <p>Conhecida como a Cidade Luz, Paris oferece arte no Louvre, história na Torre Eiffel e uma gastronomia de classe mundial.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=500" alt="Coliseu de Roma">
+                <div class="card-content">
+                    <h3>Roma, Itália</h3>
+                    <p>Um museu a céu aberto. Explore o Coliseu, o Vaticano e sinta a história milenar em cada esquina da capital italiana.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1585208798174-6cedd862099b?q=80&w=500" alt="Bonde clássico em Lisboa">
+                <div class="card-content">
+                    <h3>Lisboa, Portugal</h3>
+                    <p>Com seus azulejos coloridos e ladeiras históricas, Lisboa encanta pelo charme, pelos pastéis de Belém e pela vista do Rio Tejo.</p>
+                </div>
+            </article>
+        </section>
+
+        <section style="margin-top: 40px;">
+            <h2>Por que visitar a Europa?</h2>
+            <p>A Europa oferece uma facilidade única de locomoção entre países, permitindo conhecer diversas culturas, idiomas e arquiteturas em uma única viagem.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Guia de Viagem Europa - Projeto de Estudo</p>
+    </footer>
+
+</body>
+</html>
